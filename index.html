@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Support Ticket Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body>
+    <section class="dashboard">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="logo-container">
+          <h1>SupportDesk</h1>
+        </div>
+
+        <div class="menu">
+          <a href="#"><i class="fa-solid fa-house"></i> Dashboard</a>
+          <a href="#"><i class="fa-solid fa-ticket"></i> Tickets</a>
+          <a href="#"><i class="fa-solid fa-chart-line"></i> Analytics</a>
+          <a href="#"><i class="fa-solid fa-user-gear"></i> Settings</a>
+        </div>
+
+        <div class="logout">
+          <a href="#"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content-dashboard">
+        <!-- Header -->
+        <header class="header-container">
+          <div class="left-header-container">
+            <form>
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="text" placeholder="Search tickets..." />
+            </form>
+          </div>
+
+          <div class="right-header-container">
+            <i class="fa-solid fa-bell"></i>
+          </div>
+        </header>
+
+        <!-- Filters -->
+        <div class="filters">
+          <button class="active">All</button>
+          <button>Open</button>
+          <button>In Progress</button>
+          <button>Closed</button>
+          <button>High Priority</button>
+        </div>
+
+        <!-- Ticket List -->
+        <section class="ticket-list">
+          <div class="ticket-card">
+            <div class="ticket-info">
+              <h3>Login Issue</h3>
+              <p>User cannot access account after password reset.</p>
+            </div>
+            <div class="ticket-meta">
+              <span class="priority high">High</span>
+              <span class="status open">Open</span>
+            </div>
+          </div>
+
+          <div class="ticket-card">
+            <div class="ticket-info">
+              <h3>Billing Discrepancy</h3>
+              <p>Customer reported a double charge for last month.</p>
+            </div>
+            <div class="ticket-meta">
+              <span class="priority medium">Medium</span>
+              <span class="status progress">In Progress</span>
+            </div>
+          </div>
+
+          <div class="ticket-card">
+            <div class="ticket-info">
+              <h3>Email Notifications</h3>
+              <p>Client not receiving email alerts after ticket updates.</p>
+            </div>
+            <div class="ticket-meta">
+              <span class="priority low">Low</span>
+              <span class="status closed">Closed</span>
+            </div>
+          </div>
+        </section>
+      </main>
+    </section>
+  </body>
+</html>

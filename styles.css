@@ -1,0 +1,216 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background-color: #f5f6fa;
+}
+
+.dashboard {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  background-color: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.5rem;
+}
+
+.logo-container {
+  margin-bottom: 3rem;
+}
+
+.logo-container h1 {
+  font-size: 1.5rem;
+  color: #2c3e50;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.7rem;
+  border-radius: 0.5rem;
+  transition: 0.2s;
+}
+
+.menu a:hover {
+  background-color: #f0f0f0;
+}
+
+.logout a {
+  text-decoration: none;
+  color: #e74c3c;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+/* Header */
+.main-content-dashboard {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 2rem;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.left-header-container form {
+  background: #f5f5f5;
+  padding: 0.6rem 1rem;
+  border-radius: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.left-header-container input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 1rem;
+}
+
+.right-header-container {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.right-header-container img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  gap: 1rem;
+  padding: 1.2rem 2rem;
+}
+
+.filters button {
+  border: none;
+  background-color: #e0e0e0;
+  padding: 0.5rem 1rem;
+  border-radius: 0.8rem;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.filters .active {
+  background-color: #007bff;
+  color: #fff;
+}
+
+/* Ticket List */
+.ticket-list {
+  padding: 0 2rem 2rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ticket-card {
+  background-color: #fff;
+  border-radius: 0.8rem;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.05);
+  transition: 0.2s;
+}
+
+.ticket-card:hover {
+  transform: translateY(-2px);
+}
+
+.ticket-info h3 {
+  font-size: 1.1rem;
+  color: #2c3e50;
+}
+
+.ticket-info p {
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 0.2rem;
+}
+
+.ticket-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.4rem;
+}
+
+.priority,
+.status {
+  font-size: 0.85rem;
+  padding: 0.2rem 0.7rem;
+  border-radius: 0.6rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+/* Priority colors */
+.priority.high {
+  background-color: #ffcccc;
+  color: #b30000;
+}
+.priority.medium {
+  background-color: #ffe8b3;
+  color: #b36b00;
+}
+.priority.low {
+  background-color: #d4edda;
+  color: #1e7e34;
+}
+
+/* Status colors */
+.status.open {
+  background-color: #d1ecf1;
+  color: #0c5460;
+}
+.status.progress {
+  background-color: #fff3cd;
+  color: #856404;
+}
+.status.closed {
+  background-color: #e2e3e5;
+  color: #6c757d;
+}
